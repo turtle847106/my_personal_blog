@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="블로그 글 상세 보기 페이지">
+  <title>첫 번째 기록의 시작 | My Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header">
+    <div class="logo"><a href="index.html">My Space.</a></div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="post.html" class="active">Latest Post</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-header hidden-scroll">
+      <div class="post-meta">코드, 생각, 단상들의 나열들 | 2026. 03. 31</div>
+      <h1>첫 번째 기록의 시작</h1>
+    </article>
+
+    <div class="post-content hidden-scroll">
+      <p>드디어 나만의 블로그를 열었습니다. 이 공간은 남들에게 보여주기 위한 정제된 글보다는, 제가 느끼는 파편적인 생각의 조각들과 기술적인 배움을 툭툭 던져놓는 일기장 같은 곳입니다. "자유롭되 잔잔하게"라는 철학을 담아 구축했습니다.</p>
+      
+      <h2>왜 직접 구축했는가?</h2>
+      <p>기존 플랫폼들의 복잡한 인터페이스와 광고에 지쳐버렸기 때문입니다. 오직 글과 저만의 취향만이 남은 고요한 웹사이트를 원했습니다. 이 블로그에서는 다크 테마를 기본으로 반투명한 글래스모피즘(Glassmorphism) 효과를 주어, 집중력을 해치지 않으면서도 세련된 느낌을 내고자 노력했습니다.</p>
+      
+      <h2>사용된 핵심 코드 조각</h2>
+      <p>다음은 스크롤할 때마다 요소들이 자연스럽게 나타나도록 만든 가장 기본적인 IntersectionObserver 코드입니다. 덕분에 정적인 페이지에도 아늑한 리듬감이 생겼습니다.</p>
+      
+<pre><code>const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show-scroll');
+    }
+  });
+});
+
+const hiddenElements = document.querySelectorAll('.hidden-scroll');
+hiddenElements.forEach((el) => observer.observe(el));
+</code></pre>
+
+      <p>앞으로 이곳에는 일상적인 스냅샷이나 작지만 즐거운 코딩 실험들이 자리 잡을 예정입니다. 조용히, 가끔씩 들러주세요.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Personal Blog. Stay Free, Stay Calm.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

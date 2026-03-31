@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="자유롭고 잔잔한 나만의 기록 공간.">
+  <title>잔잔한 기록 | My Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 네비게이션 헤더 -->
+  <header id="header">
+    <div class="logo"><a href="index.html">My Space.</a></div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="post.html">Latest Post</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 메인 대문 (Hero Section) -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>자유롭게, 또 잔잔하게</h1>
+      <p>일상의 조각들과 기술적인 깨달음을 기록하는 나만의 쉼터입니다. 어떤 구속이나 부담 없이 떠오르는 생각들을 채워나갑니다.</p>
+      <a href="#recent-posts" class="btn">기록 둘러보기</a>
+      <a href="about.html" class="btn outline">내 소개</a>
+    </div>
+  </section>
+
+  <!-- 최근 게시글 목록 -->
+  <main>
+    <section id="recent-posts">
+      <h2 class="section-title hidden-scroll">Recent Thoughts</h2>
+      <div class="grid">
+        <!-- 첫 번째 글 -->
+        <article class="card hidden-scroll">
+          <span class="date">2026. 03. 31</span>
+          <h3>첫 번째 기록의 시작</h3>
+          <p>이곳은 저만의 지극히 사적이고 자유로운 온라인 기록장입니다. 글을 시작하기에 앞서 어떤 마음가짐으로 이 공간을 가꿀지 고민해 보았습니다.</p>
+          <a href="post.html" class="read-more">Read More 
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+        
+        <!-- 두 번째 글 -->
+        <article class="card hidden-scroll">
+          <span class="date">2026. 03. 28</span>
+          <h3>효율적인 코딩 습관 만들기</h3>
+          <p>코드를 잘 짜는 것 이상으로 지속 가능한 휴식과 작업 리듬을 맞추는 것이 중요하다고 느꼈습니다. 제가 시도해 본 몇 가지 작은 변화들을 공유합니다.</p>
+          <a href="#" class="read-more">Read More 
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <!-- 세 번째 글 -->
+        <article class="card hidden-scroll">
+          <span class="date">2026. 03. 15</span>
+          <h3>영감(Inspiration)을 얻는 곳</h3>
+          <p>새로운 아이디어가 고갈되었을 때, 완전히 다른 분야의 글을 읽거나 바깥 공기를 쐬는 것이 얼마나 큰 도움이 되는지 이야기해 봅니다.</p>
+          <a href="#" class="read-more">Read More 
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Personal Blog. Stay Free, Stay Calm.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
