@@ -1,77 +1,1021 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="자유롭고 잔잔한 나만의 기록 공간.">
-  <title>잔잔한 기록 | My Blog</title>
-  <link rel="stylesheet" href="style.css">
+<html class="dark" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="자유롭고 잔잔한 나만의 기록 공간." name="description"/>
+<title>홈 | 신택틱 딥</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#dfe2eb",
+                    "surface-container-low": "#181c22",
+                    "secondary-fixed-dim": "#d1bcff",
+                    "primary-fixed-dim": "#4cd6ff",
+                    "error": "#ffb4ab",
+                    "on-tertiary": "#003828",
+                    "on-surface": "#dfe2eb",
+                    "background": "#10141a",
+                    "on-tertiary-fixed": "#002116",
+                    "on-background": "#dfe2eb",
+                    "error-container": "#93000a",
+                    "on-surface-variant": "#c5c6cd",
+                    "on-primary": "#003543",
+                    "surface-bright": "#353940",
+                    "outline-variant": "#44474d",
+                    "on-tertiary-fixed-variant": "#00513c",
+                    "surface": "#10141a",
+                    "primary-container": "#001c25",
+                    "surface-container-lowest": "#0a0e14",
+                    "tertiary-fixed": "#36ffc4",
+                    "surface-container-highest": "#31353c",
+                    "on-secondary": "#3c0090",
+                    "inverse-primary": "#00677f",
+                    "on-secondary-fixed-variant": "#5700c9",
+                    "secondary": "#d1bcff",
+                    "surface-variant": "#31353c",
+                    "on-secondary-container": "#ddcdff",
+                    "on-secondary-fixed": "#23005b",
+                    "on-primary-container": "#008dad",
+                    "outline": "#8f9097",
+                    "tertiary": "#00e1ab",
+                    "on-primary-fixed": "#001f28",
+                    "secondary-container": "#7000ff",
+                    "primary": "#4cd6ff",
+                    "on-error-container": "#ffdad6",
+                    "surface-container": "#1c2026",
+                    "on-tertiary-container": "#00946f",
+                    "tertiary-container": "#001e14",
+                    "surface-tint": "#4cd6ff",
+                    "inverse-on-surface": "#2d3137",
+                    "tertiary-fixed-dim": "#00e1ab",
+                    "primary-fixed": "#b7eaff",
+                    "on-primary-fixed-variant": "#004e60",
+                    "surface-container-high": "#262a31",
+                    "on-error": "#690005",
+                    "secondary-fixed": "#e9ddff",
+                    "surface-dim": "#10141a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .glass-nav {
+            background: rgba(16, 20, 26, 0.7);
+            backdrop-filter: blur(12px);
+        }
+        .logic-bar {
+            height: 2px;
+            background: linear-gradient(to right, #4cd6ff, #d1bcff);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 35%;
+            z-index: 100;
+        }
+    </style>
 </head>
-<body>
-  <!-- 네비게이션 헤더 -->
-  <header id="header">
-    <div class="logo"><a href="index.html">My Space.</a></div>
-    <nav>
-      <ul id="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="post.html">Latest Post</a></li>
-      </ul>
-    </nav>
-  </header>
+<body class="bg-background text-on-surface antialiased selection:bg-primary/30 selection:text-primary flex flex-col min-h-screen">
+<div class="logic-bar"></div>
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#10141a]/70 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.3)]">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-cyan-400" data-icon="terminal">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-cyan-400 font-['Manrope']"><a href="index.html">신택틱 딥</a></span>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-cyan-400 border-b-2 border-cyan-400 pb-1 font-['Inter'] text-sm font-medium" href="index.html">홈</a>
+<a class="text-slate-400 hover:text-cyan-300 transition-colors font-['Inter'] text-sm font-medium" href="about.html">소개</a>
+<a class="text-slate-400 hover:text-cyan-300 transition-colors font-['Inter'] text-sm font-medium" href="post.html">최신 글</a>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-cyan-400 transition-colors" data-icon="search">search</span>
+</div>
+<button class="md:hidden text-cyan-400">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
 
-  <!-- 메인 대문 (Hero Section) -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>자유롭게, 또 잔잔하게</h1>
-      <p>일상의 조각들과 기술적인 깨달음을 기록하는 나만의 쉼터입니다. 어떤 구속이나 부담 없이 떠오르는 생각들을 채워나갑니다.</p>
-      <a href="#recent-posts" class="btn">기록 둘러보기</a>
-      <a href="about.html" class="btn outline">내 소개</a>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto flex flex-col gap-32 flex-grow">
+  <!-- Hero Section -->
+  <section class="flex flex-col items-center text-center mt-12 mb-12">
+    <div class="inline-flex items-center gap-2 px-3 py-1 mb-8 rounded-full bg-primary-container/50 text-primary text-xs font-bold tracking-widest uppercase border border-primary/20">
+      <span class="material-symbols-outlined text-[16px]">history_edu</span>
+      Personal Records
+    </div>
+    <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight text-on-surface mb-8 font-['Manrope']">
+      자유롭게,<br/>
+      <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-tertiary">또 잔잔하게</span>
+    </h1>
+    <p class="text-lg text-on-surface-variant max-w-2xl leading-relaxed mb-10 font-['Inter']">
+      일상의 조각들과 기술적인 깨달음을 기록하는 나만의 쉼터입니다. 어떤 구속이나 부담 없이 떠오르는 생각들을 채워나갑니다.
+    </p>
+    <div class="flex flex-wrap gap-4 justify-center">
+      <a href="#recent-posts" class="bg-primary text-on-primary px-8 py-3 rounded-md font-bold text-sm hover:shadow-[0_0_20px_rgba(76,214,255,0.3)] transition-all active:scale-95 inline-flex items-center gap-2">
+        기록 둘러보기
+        <span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+      </a>
+      <a href="about.html" class="text-primary border border-primary/30 px-8 py-3 rounded-md font-bold text-sm hover:bg-primary/10 transition-all active:scale-95">
+        내 소개
+      </a>
     </div>
   </section>
 
-  <!-- 최근 게시글 목록 -->
-  <main>
-    <section id="recent-posts">
-      <h2 class="section-title hidden-scroll">Recent Thoughts</h2>
-      <div class="grid">
-        <!-- 첫 번째 글 -->
-        <article class="card hidden-scroll">
-          <span class="date">2026. 03. 31</span>
-          <h3>첫 번째 기록의 시작</h3>
-          <p>이곳은 저만의 지극히 사적이고 자유로운 온라인 기록장입니다. 글을 시작하기에 앞서 어떤 마음가짐으로 이 공간을 가꿀지 고민해 보았습니다.</p>
-          <a href="post.html" class="read-more">Read More 
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </article>
-        
-        <!-- 두 번째 글 -->
-        <article class="card hidden-scroll">
-          <span class="date">2026. 03. 28</span>
-          <h3>효율적인 코딩 습관 만들기</h3>
-          <p>코드를 잘 짜는 것 이상으로 지속 가능한 휴식과 작업 리듬을 맞추는 것이 중요하다고 느꼈습니다. 제가 시도해 본 몇 가지 작은 변화들을 공유합니다.</p>
-          <a href="#" class="read-more">Read More 
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </article>
+  <!-- Recent Posts -->
+  <section id="recent-posts">
+    <div class="flex items-center justify-between mb-12">
+      <h2 class="text-3xl font-bold font-['Manrope']">Recent Thoughts</h2>
+      <a href="#" class="text-sm font-medium text-primary hover:underline underline-offset-4">모두 보기</a>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-        <!-- 세 번째 글 -->
-        <article class="card hidden-scroll">
-          <span class="date">2026. 03. 15</span>
-          <h3>영감(Inspiration)을 얻는 곳</h3>
-          <p>새로운 아이디어가 고갈되었을 때, 완전히 다른 분야의 글을 읽거나 바깥 공기를 쐬는 것이 얼마나 큰 도움이 되는지 이야기해 봅니다.</p>
-          <a href="#" class="read-more">Read More 
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </article>
-      </div>
-    </section>
-  </main>
+      <!-- Card 1 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 15</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-1.html">기호학의 궁극: 언어로 실체를 주조하다</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 1번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-1.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
 
-  <footer>
-    <p>&copy; 2026 My Personal Blog. Stay Free, Stay Calm.</p>
-  </footer>
+      <!-- Card 2 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 16</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-2.html">플라톤의 이데아와 객체 지향 프로그래밍</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 2번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-2.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
 
-  <script src="script.js"></script>
-</body>
-</html>
+      <!-- Card 3 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 17</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-3.html">루프(Loop), 순환하는 시간성과 영원회귀</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 3번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-3.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 18</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-4.html">디버깅: 불안과 자아 성찰의 또 다른 이름</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 4번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-4.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 19</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-5.html">모놀리틱에서 마이크로서비스로: 사회 구조의 은유</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 5번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-5.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 20</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-6.html">멈춰버린 에러 코드 안에서 발견하는 자유</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 6번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-6.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 7 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 21</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-7.html">결론: 가장 이성적인 도구로 적어 내리는 서정시</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 7번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-7.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 8 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 22</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-8.html">변수(Variable): 기억할 만한 모든 것들의 공간</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 8번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-8.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 9 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 23</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-9.html">상수(Constant): 삶의 기준을 붙잡는 닻</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 9번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-9.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 10 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 24</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-10.html">함수(Function): 입력과 출력, 카르마의 톱니바퀴</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 10번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-10.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 11 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 25</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-11.html">클로저(Closure): 지나간 시간을 품고 사는 존재</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 11번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-11.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 12 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 26</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-12.html">스코프(Scope): 내가 허락된 세계의 경계선</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 12번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-12.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 13 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 27</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-13.html">재귀 함수(Recursion): 끝없이 나를 마주하는 거울 방</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 13번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-13.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 14 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 28</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-14.html">배열(Array): 연대하는 데이터들의 행진</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 14번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-14.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 15 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 29</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-15.html">트리(Tree): 뿌리부터 우주로 뻗어나가는 생명력</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 15번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-15.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 16 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 30</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-16.html">해시(Hash): 카오스 속에서 찾는 완벽한 질서</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 16번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-16.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 17 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 2</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-17.html">이벤트(Event): 고요한 우주를 깨우는 단 한 번의 외침</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 17번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-17.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 18 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 3</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-18.html">DOM: 문서를 지탱하는 거대한 생명수</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 18번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-18.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 19 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 4</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-19.html">렌더링(Rendering): 추상이 물리적 빛으로 환생하는 순간</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 19번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-19.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 20 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 5</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-20.html">캐싱(Caching): 가장 소중한 것을 곁에 두려는 욕망</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 20번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-20.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 21 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 6</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-21.html">가비지 컬렉터(Garbage Collector): 망각의 평온함</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 21번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-21.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 22 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 7</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-22.html">비동기(Async): 각자의 시간선에서 흐르는 자유</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 22번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-22.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 23 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 8</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-23.html">프로미스(Promise): 반드시 지켜질 내일의 약속</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 23번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-23.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 24 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 9</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-24.html">API: 타인의 섬과 소통하는 은빛 다리</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 24번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-24.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 25 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 10</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-25.html">레거시(Legacy): 어느 위대한 선구자의 화석화된 땀</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 25번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-25.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 26 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 11</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-26.html">리팩토링(Refactoring): 보이지 않는 곳을 깎는 예술</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 26번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-26.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 27 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 12</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-27.html">버전 관리(Git): 끊임없이 나뉘고 합쳐지는 평행 우주</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 27번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-27.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 28 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 13</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-28.html">커밋(Commit): 시간의 모래밭에 꽂는 확신의 깃발</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 28번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-28.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 29 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 14</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-29.html">브랜치(Branch): 또 다른 내가 선택할 수 있었던 삶</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 29번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-29.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 30 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 15</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-30.html">머지(Merge): 두 세계의 아름다운 융합과 충돌</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 30번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-30.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 31 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 16</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-31.html">오픈 소스(Open Source): 조건 없는 사랑과 연대의 인류애</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 31번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-31.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 32 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 17</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-32.html">보안(Security): 경계에 선 파수꾼의 고독</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 32번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-32.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 33 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 18</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-33.html">알고리즘(Algorithm): 혼돈 속에서 가장 우아한 길을 찾는 탐험</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 33번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-33.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 34 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 19</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-34.html">다형성(Polymorphism): 하나의 형태가 천 가지로 화답하는 축제</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 34번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-34.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 35 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 20</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-35.html">추상화(Abstraction): 복잡함을 덮고 본질만 남기는 미니멀리즘</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 35번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-35.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 36 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 21</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-36.html">캡슐화(Encapsulation): 연약한 내면을 보호하는 기사의 갑옷</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 36번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-36.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 37 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 22</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-37.html">상속(Inheritance): 세대를 관통하며 이어지는 지혜의 핏줄</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 37번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-37.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 38 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 23</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-38.html">타입(Type) 시스템: 이성과 논리로 지어 올린 안전망</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 38번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-38.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 39 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 24</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-39.html">스레드(Thread): 한 사람 안에 깃든 수많은 자아의 질주</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 39번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-39.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 40 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 25</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-40.html">디펜던시(Dependency): 우리는 누구도 완벽히 혼자일 수 없다</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 40번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-40.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 41 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 26</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-41.html">프레임워크(Framework): 거인의 어깨 위에서 바라보는 새로운 지평</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 41번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-41.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 42 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 27</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-42.html">디자인 패턴(Design Pattern): 선인들이 남긴 은하수 지시등</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 42번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-42.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 43 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 28</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-43.html">제로 인덱스(0-Index): 시작을 아무것도 없는 '무(無)'에서 정의하는 자세</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 43번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-43.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 44 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 29</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-44.html">데드라인(Deadline): 기적을 낳는 창조의 촉매</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 44번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-44.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 45 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 30</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-45.html">샌드박스(Sandbox): 천 번을 죽어도 다시 살아나는 불멸의 놀이터</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 45번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-45.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 46 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 1</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-46.html">오버플로우(Overflow): 허용된 그릇을 넘쳐흐를 때의 붕괴</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 46번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-46.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 47 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 2</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-47.html">정규식(Regex): 어지러움 속에서 오직 한 줌의 진실만을 건지는 그물</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 47번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-47.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 48 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 3</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-48.html">파이프라인(Pipeline): 멈추지 않고 흘러야만 하는 창조의 강</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 48번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-48.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 49 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 4</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-49.html">클린 코드(Clean Code): 후세를 향해 띄우는 가장 깨끗한 편지</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 49번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-49.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+
+      <!-- Card 50 -->
+      <article class="bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between group hover:bg-surface-container-high transition-colors border border-white/5 hover:border-primary/30">
+        <div>
+          <span class="text-xs font-mono text-primary font-bold tracking-wider block mb-4">2026. 04. 5</span>
+          <h3 class="text-2xl font-bold mb-4 text-on-surface group-hover:text-cyan-300 transition-colors">
+            <a href="post-50.html">코더에서 크리에이터로: 결국 인간을 향한 찬가</a>
+          </h3>
+          <p class="text-on-surface-variant leading-relaxed mb-8 text-sm">
+            이 글은 코딩이 지닌 철학적 기호성과 인문학적 연결고리를 탐구하는 50번째 섹션입니다. 기계어 사이로 엿보이는 아름다운 은유를 기록합니다.
+          </p>
+        </div>
+        <a href="post-50.html" class="inline-flex items-center gap-2 text-sm font-bold text-secondary group-hover:text-primary transition-colors mt-auto">
+          Read More 
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </article>
+    </div>
+  </section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#10141a] border-t border-white/5 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<p class="font-['Inter'] text-xs text-slate-500">© 2026 신택틱 딥. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-cyan-300 transition-colors font-['Inter'] text-xs" href="#">Github</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors font-['Inter'] text-xs" href="#">LinkedIn</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors font-['Inter'] text-xs" href="#">RSS</a>
+</div>
+</div>
+</footer>
+</body></html>

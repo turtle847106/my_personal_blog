@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html class="dark" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="코딩의 상징성과 연관성을 다룬 50페이지짜리 철학 에세이" name="description"/>
+<title>코딩의 상징성과 연관성 | 신택틱 딥</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#dfe2eb",
+                    "surface-container-low": "#181c22",
+                    "secondary-fixed-dim": "#d1bcff",
+                    "primary-fixed-dim": "#4cd6ff",
+                    "error": "#ffb4ab",
+                    "on-tertiary": "#003828",
+                    "on-surface": "#dfe2eb",
+                    "background": "#10141a",
+                    "on-tertiary-fixed": "#002116",
+                    "on-background": "#dfe2eb",
+                    "error-container": "#93000a",
+                    "on-surface-variant": "#c5c6cd",
+                    "on-primary": "#003543",
+                    "surface-bright": "#353940",
+                    "outline-variant": "#44474d",
+                    "on-tertiary-fixed-variant": "#00513c",
+                    "surface": "#10141a",
+                    "primary-container": "#001c25",
+                    "surface-container-lowest": "#0a0e14",
+                    "tertiary-fixed": "#36ffc4",
+                    "surface-container-highest": "#31353c",
+                    "on-secondary": "#3c0090",
+                    "inverse-primary": "#00677f",
+                    "on-secondary-fixed-variant": "#5700c9",
+                    "secondary": "#d1bcff",
+                    "surface-variant": "#31353c",
+                    "on-secondary-container": "#ddcdff",
+                    "on-secondary-fixed": "#23005b",
+                    "on-primary-container": "#008dad",
+                    "outline": "#8f9097",
+                    "tertiary": "#00e1ab",
+                    "on-primary-fixed": "#001f28",
+                    "secondary-container": "#7000ff",
+                    "primary": "#4cd6ff",
+                    "on-error-container": "#ffdad6",
+                    "surface-container": "#1c2026",
+                    "on-tertiary-container": "#00946f",
+                    "tertiary-container": "#001e14",
+                    "surface-tint": "#4cd6ff",
+                    "inverse-on-surface": "#2d3137",
+                    "tertiary-fixed-dim": "#00e1ab",
+                    "primary-fixed": "#b7eaff",
+                    "on-primary-fixed-variant": "#004e60",
+                    "surface-container-high": "#262a31",
+                    "on-error": "#690005",
+                    "secondary-fixed": "#e9ddff",
+                    "surface-dim": "#10141a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .glass-nav {
+            background: rgba(16, 20, 26, 0.7);
+            backdrop-filter: blur(12px);
+        }
+        .logic-bar {
+            height: 2px;
+            background: linear-gradient(to right, #4cd6ff, #d1bcff);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 35%;
+            z-index: 100;
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* 스크롤 감추기 */
+        .hidden-scroll::-webkit-scrollbar {
+            display: none;
+        }
+        .hidden-scroll {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-primary/30 selection:text-primary flex flex-col min-h-screen">
+<div class="logic-bar"></div>
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#10141a]/70 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.3)]">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-cyan-400" data-icon="terminal">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-cyan-400 font-['Manrope']"><a href="index.html">신택틱 딥</a></span>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-400 hover:text-cyan-300 transition-colors font-['Inter'] text-sm font-medium" href="index.html">홈</a>
+<a class="text-slate-400 hover:text-cyan-300 transition-colors font-['Inter'] text-sm font-medium" href="about.html">소개</a>
+<a class="text-cyan-400 border-b-2 border-cyan-400 pb-1 font-['Inter'] text-sm font-medium" href="post.html">최신 글</a>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-cyan-400 transition-colors" data-icon="search">search</span>
+</div>
+<button class="md:hidden text-cyan-400">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+
+<main class="pt-32 pb-16 px-6 max-w-3xl mx-auto flex-grow w-full flex flex-col justify-between min-h-[80vh]">
+  <article class="flex-grow flex flex-col pt-12 items-center text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-highest text-xs font-mono font-medium rounded text-on-surface-variant mb-6">철학과 문학, 그리고 기술</div>
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight leading-tight text-on-surface mb-16 font-['Manrope']">
+        코딩의 상징성과 연관성
+      </h1>
+      
+      <!-- Current Page Content Container -->
+      <div id="content-container" class="prose prose-invert prose-lg max-w-none mx-auto py-12 flex flex-col justify-center items-center flex-grow w-full text-center min-h-[250px]">
+         <!-- JS에 의해 데이터가 주입됩니다 -->
+      </div>
+  </article>
+
+  <!-- Pagination Box -->
+  <div class="mt-16 bg-surface-container-low rounded-2xl p-6 border border-white/5 shadow-2xl flex flex-col sm:flex-row items-center justify-between gap-6">
+      <button id="prev-btn" class="px-5 py-2.5 rounded-lg flex items-center gap-2 bg-surface-container hover:bg-surface-container-high transition-all text-slate-300 font-bold border border-white/5 group">
+          <span class="material-symbols-outlined group-hover:-translate-x-1 transition-transform text-lg">arrow_back</span>
+          이전
+      </button>
+      
+      <div id="page-numbers" class="flex gap-2 text-sm font-mono items-center overflow-x-auto hidden-scroll max-w-[200px] sm:max-w-[300px]">
+          <!-- 페이지 숫자 -->
+      </div>
+
+      <button id="next-btn" class="px-5 py-2.5 rounded-lg flex items-center gap-2 bg-primary/10 hover:bg-primary/20 text-primary transition-all font-bold border border-primary/20 group">
+          다음
+          <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform text-lg">arrow_forward</span>
+      </button>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#10141a] border-t border-white/5 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<p class="font-['Inter'] text-xs text-slate-500">© 2026 신택틱 딥. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-cyan-300 transition-colors font-['Inter'] text-xs" href="#">Github</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors font-['Inter'] text-xs" href="#">LinkedIn</a>
+<a class="text-slate-500 hover:text-cyan-300 transition-colors font-['Inter'] text-xs" href="#">RSS</a>
+</div>
+</div>
+</footer>
+
+<script>
+const pagesData = [
+    { title: "머리말: 빈 화면의 우주", text: "검은 모니터의 텅 빈 공간. 이곳은 어떤 물리적 제약도 존재하지 않는 세계이며, 새로운 우주를 짓기 위한 완전한 진공 상태이다." },
+    { title: "제1장. 발성(發聲)과 창조", text: "변수를 화면에 선언(Declaration)하는 순간, 그토록 차갑고 고요하던 아무것도 없던 허공에서 비로소 독립된 실체(State)가 태어난다." },
+    { title: "제2장. 기호의 거대한 의미망", text: "개발자가 쓴 코드 한 줄은 단지 컴퓨터를 향한 딱딱한 명령어가 아니다. 과거와 미래의 나, 그리고 타인과 맥락을 공유하는 문학적 기호다." },
+    { title: "제3장. 이름 짓기(Naming)의 형벌", text: "개발자에게 가장 고통스러운 형벌은 변수에 이름을 붙이는 것이다. 이름이 명확해야만 비로소 그 대상이 세계에서 고유성을 얻기 때문." },
+    { title: "제4장. 이데아의 강림", text: "클래스(Class)는 플라톤이 말한 세계의 완벽한 형상, 즉 이데아다. 우리가 짜 넣은 완벽한 설계도는 추상계에 영원히 존재한다." },
+    { title: "제5장. 그림자, 인스턴스(Instance)", text: "화면에 부딪혀 나타나는 객체(인스턴스)는 완벽한 이데아가 현실 메모리로 쏟아져 나온, 아름답지만 언젠가 소멸할 불완전한 그림자에 불과하다." },
+    { title: "제6장. 순환과 영원회귀", text: "이벤트 루프(Loop) 작동 원리는 철학자 니체의 '영원회귀'를 눈앞에 실현시킨다. 아무것도 끝마치지 않은 상태로 똑같은 공간을 맴돈다." },
+    { title: "제7장. 조건분기(If)의 철학", text: "If와 Else는 우리가 살아가는 삶에서 마주하는 수많은 운명의 갈림길을 뜻한다. 논리 조건의 미세한 분기 하나가 세계의 결말을 송두리째 바꾼다." },
+    { title: "제8장. 예외(Exception)와 수용", text: "아무리 결함 없이 설계된 시스템에도 언젠가는 오류가 침투한다. Try-Catch는 이 불명확함을 배척하지 않고 부드럽게 껴안는 따뜻한 통제의 철학이다." },
+    { title: "제9장. 재귀 함수의 거울", text: "자신을 다시 호출하는 기이한 함수. 이는 끊임없이 자아를 들여다보는 성찰이자, 거울과 거울이 겹쳐 만들어 낸 무한한 심연상이다." },
+    { title: "제10장. 모듈화의 지혜", text: "거대한 벽돌을 아주 작게 쪼개는 것. 모듈화는 지나치게 커진 하나의 무거운 자아를 가볍고 독립적인 구조로 해체해 가는 성숙함의 지표다." },
+    { title: "제11장. 순수주의", text: "순수 함수(Pure Function)란, 내부의 행위가 절대 바깥 세계의 질서를 무너뜨리지 않겠다는 금욕적인 약속과도 같다." },
+    { title: "제12장. 메모리의 무거운 중력", text: "모든 데이터는 무거워지고 가라앉는다. 잊힌 데이터를 가비지 컬렉터(Garbage Collector)에게 넘겨주는 담담한 행위는 현자의 비움(Emptying)을 닮았다." },
+    { title: "제13장. 인터페이싱의 미학", text: "내부의 찢긴 상처와 복잡함은 철저히 숨기고 외부에는 가장 단순하고 잘 약속된 겉모습(Interface)만을 보여주는 것. 완벽한 추상화의 슬픈 이면이다." },
+    { title: "제14장. 버그와의 평화협정", text: "결함 없는 완벽한 삶이란 애초에 존재하지 않듯 완벽한 코드도 없다. 오직 버그를 마주할 용기를 지닐 때 우리 시스템은 더 넓은 안정을 맞이한다." },
+    { title: "제15장. 상태(State)의 카르마", text: "리덕스와 다수의 상태 관리자. 이곳에서는 한 번 누적된 과거의 행위(Action)가 소멸하지 않고 현재의 나자신(Store)을 채워가는 업보를 관장한다." },
+    { title: "제16장. 비동기(Async)적 삶", text: "나 아닌 다른 대상이 끝날 때까지 멍하니 대기하지 않는 삶(Non-blocking). 남에게 의지하지 않고 각자의 흐름 속에서 피어나는 시간의 연금술." },
+    { title: "제17장. 컴파일러, 가장 엄격한 신", text: "문법과 괄호 한 치의 어긋남조차 자비 없이 쳐내는 컴파일러. 하지만 이 차디찬 문턱을 통과해야만 세상엔 비로소 단단한 질서가 세워진다." },
+    { title: "제18장. 프로토콜, 언어의 통일", text: "경계와 언어가 다른 전 세계의 컴퓨터가 네트워크 속에서 HTTP라는 규칙 하나로 소통한다. 바벨탑이 부서진 이후 인류가 찾아낸 가장 평등한 언어다." },
+    { title: "제19장. 스레딩(Threading)", text: "때로는 세상이 수 백 갈래로 쪼개져 나와 동시에 내달린다. 그 어지러운 마음의 병렬 구조 속에서 서로 충돌하지 않는 것(Deadlock 회피)이 핵심이다." },
+    { title: "제20장. 레거시(Legacy)", text: "과거 누군가 남기고 떠난 코드, 레거시. 함부로 손가락질 마라. 오늘 나의 가장 앞선 첨단의 코드도 내일은 먼지를 뒤집어쓴 레거시가 될 운명이니." },
+    { title: "제21장. 주석(Comments), 감정의 화석", text: "컴퓨터에게는 철저히 외면당하면서 훗날 코드를 만질 동료 인간만을 위해 남겨놓은 문자. 그것에 우리는 변명, 애환, 감정의 흔적을 숨겨놓는다." },
+    { title: "제22장. 마이크로서비스", text: "중앙 통제실이 거느리는 폭압적인 제도를 벗어던지고 개인이 자율적으로 결정하고 서로 연대하는 분산 네트워크로의 아름다운 해방이자 진화." },
+    { title: "제23장. 로그(Log)의 맹신", text: "지나간 모든 발자국 그리고 최후의 재난 속에서 오로지 의지할 수 있는 유일한 진실. 세상이 끝나는 날 발견될 단단한 블랙박스." },
+    { title: "제24장. 리팩토링", text: "누가 알아주지도, 그 어떤 화려한 새 기능도 생겨나지 않지만, 오직 자신만의 코드를 가장 깨끗하게 다듬기 위한 구도자의 행위. 예술가의 내적 만족." },
+    { title: "제25장. 커밋(Commit)", text: "흐르는 시간이라는 모래밭 위에 말뚝을 박아 고정하는 것. 개발자에게 커밋 메시지란 묘비명이며 삶의 역사책이다." },
+    { title: "제26장. 의존성(Dependencies)", text: "홀로 하늘을 나는 독불장군은 없다. 거대한 구조물은 보이지 않는 수만 명의 오픈소스 작가들이 대원칙으로 밀어주는 힘 위에 서 있다." },
+    { title: "제27장. 캐싱(Caching)", text: "가장 소중한 기억은 손만 뻗으면 바로 꺼낼 수 있는 서랍장(Cache)에 보관해 둔다. 허나 오염된 기억을 손에서 놓아내는 일이 세상에서 제일 썼다." },
+    { title: "제28장. 타입 가드(Type Guard)", text: "불확실하게 날아오는 데이터들로부터 내 영토를 방어하는 견고한 성벽. 내부 규칙이 엄격하게 지켜질수록 자유는 모순되게도 더욱 커진다." },
+    { title: "제29장. 알고리즘의 우아함", text: "산의 정상에 도달하는 경로는 수천 갈래이지만 우주의 엔트로피 소모를 절묘하게 빗겨나 단 한 번의 숨결로 솟아오르는 우아한 길." },
+    { title: "제30장. 프레임워크", text: "거인의 어깨이자 황금 갑옷. 너무 강력한 제약 속으로 스스로 걸어 들어갔을 때 주어지는 비약적인 속도와 무한한 포용력에 대하여." },
+    { title: "제31장. 다크 모드", text: "찬연한 빛의 캔버스를 포기하고 모니터의 바탕을 어둠으로 규정할 때 텍스트는 비로소 섬광이 되어 안구를 평화롭게 침범한다." },
+    { title: "제32장. 제로 인덱스의 철학", text: "우리는 언제나 1 대신 숫자 0에서부터 시작한다. '아무것도 없음' 그 자체를 완전한 무언가로 온전히 대우하는 세상의 지혜다." },
+    { title: "제33장. 데드라인의 축복", text: "마감일은 창조적 기적을 일으키는 유일한 마법이다. 절대 끝낼 수 없을 듯한 세계를 폭발적 아드레날린으로 하루 만에 짓게 하는 무자비성." },
+    { title: "제34장. 샌드박스의 자유", text: "현실의 인간은 돌이킬 수 없는 실수에 스러지나 모래놀이터(샌드박스)에서의 창조주는 수백 번을 박살 나고 다시 일어서도 털끝 하나 훼손되지 않는다." },
+    { title: "제35장. 오버플로우(Overflow)", text: "나그네의 그릇 깊이를 간과하고 쏟아져 내리는 폭우. 욕망을 통제하지 못해 메모리의 댐이 터져 세상 전체를 마비시키는 이치." },
+    { title: "제36장. 시프트 연산의 직관", text: "수많은 숫자를 곱하고 나누는 치열함보다 기호를 한 칸 옆으로 슬쩍 밀어버리는 무던함이 세상에서 가장 빠를 때가 있다." },
+    { title: "제37장. 보안(Security), 열림과 닫힘", text: "시스템이 바깥세상과 온전히 마주할 때 필연적으로 엄습해 오는 암묵적 공포와 불안. 누군가에게만 빗장을 여는 경계선의 예술." },
+    { title: "제38장. 무의식의 쿠키(Cookie)", text: "웹 브라우저가 잠든 새 서로에게 조용히 남기는 무의식의 파편들. 당신이 이전에 어떤 기억과 취향을 품고 살았는지 입증하는 작은 디지털 거울." },
+    { title: "제39장. 돔(DOM) 트리의 이파리", text: "나무뿌리가 줄기를 세우고 천 개의 이파리를 순서대로 무성하게 가지 쳐 나가듯, 인터넷 문서 역시 유기적인 심장 아래 피어난다." },
+    { title: "제40장. 심판, 데프콘의 배포", text: "지금껏 내가 매일 쌓아온 구조물이 마침내 온 우주에 공개되는 날. 키보드 위에 올라간 손을 맞잡고 그저 신의 자비를 간구하는 적막의 공간." },
+    { title: "제41장. 오픈 소스의 연대", text: "가장 공들인 설계도를 불특정 다수에게 공짜로 열어젖히는 숭고한 행위. 그들이 이 건물을 부수건 보수하건 신경 쓰지 않는 무조건적인 사랑의 언어다." },
+    { title: "제42장. 하드웨어의 무덤", text: "노쇠한 기계(몸통)가 마침내 목숨이 끊어져 불타도, 논리와 정신의 집합은 즉시 가장 싱싱한 다른 몸통으로 손쉽게 이전되어 영생을 누린다." },
+    { title: "제43장. 정규 표현식 (Regex)", text: "무질서가 난무하는 혼란스러운 폭풍 바다에서 가장 정밀한 작살 하나만을 들어 올려 기어이 내가 찾던 투명한 진실의 물고기만을 건져 올린다." },
+    { title: "제44장. 콜백의 지옥 (Callback Hell)", text: "시간이 시간을 잡고 물어 깊은 낭떠러지로 영원히 하강하는 악몽. 너무 많은 타래에 의지해 삶을 살아갈 때 겪게 될 혼란스러운 피라미드의 공포." },
+    { title: "제45장. 도커(Docker)의 방주", text: "바다의 모든 서버들이 불타 침몰할 때, 오로지 이 콘테이너 한 칸에 모든 논리적 생태를 담아 다른 차원에 흔적 없이 이식시키는, 모던 노아의 방주." },
+    { title: "제46장. 파이프라인의 강물", text: "하나의 흐름이 고여 썩지 않게 두라. 모든 공정은 오로지 위에서 아래로 미끄러져야만 무한한 창조물을 끊김 없이 강물 위로 밀어낼 수 있다." },
+    { title: "제47장. 다형성(Polymorphism)", text: "광장에 모여 같은 지시를 듣더라도 사람마다 자신의 언어로 다르게 소리 높여 대답하는, 생태계가 품은 눈부신 포용성과 풍요의 축제다." },
+    { title: "제48장. 불변성의 서약 (Immutability)", text: "나에게 주어진 것을 절대로 뜯어고쳐 상처입히지 않으리. 오직 원래 모습을 보존한 채로 새로운 버전을 복제해 냄으로써 영원한 평화를 약속한다." },
+    { title: "제49장. 클린 아키텍처", text: "지금껏 거쳐온 모든 논리와 복잡성들을 무도회의 정원수처럼 가장 우아한 자리에 배열하는 일. 오랜 방랑을 거친 개발자의 가장 거룩한 종착역이다." },
+    { title: "제50장. 결국 인간을 향하다", text: "코드와 기호의 끝에서 모니터를 쓰다듬으며 만들어낸 이 모든 것들은 기계의 안위가 아니라 모니터 반대편에 있을 또 다른 '너'와 '나'를 잇는 따뜻한 상징이다." }
+];
+
+let currentPage = 1;
+
+function renderPage(page) {
+    if(page < 1 || page > pagesData.length) return;
+    currentPage = page;
+    
+    const container = document.getElementById('content-container');
+    const data = pagesData[page - 1];
+    
+    // Clear inner content to rerun animation
+    container.innerHTML = '';
+    container.classList.remove('fade-in');
+    void container.offsetWidth; // Force Reflow
+    
+    container.innerHTML = `
+        <h2 class="text-xl text-primary mb-8 font-mono tracking-widest">\${data.title}</h2>
+        <p class="text-2xl md:text-3xl font-light italic leading-loose text-on-surface max-w-2xl mx-auto break-keep">
+            "\${data.text}"
+        </p>
+    `;
+    container.classList.add('fade-in');
+    
+    renderPagination();
+}
+
+function renderPagination() {
+    const pageNumbers = document.getElementById('page-numbers');
+    pageNumbers.innerHTML = '';
+    
+    const totalPages = pagesData.length;
+    
+    for (let i = 1; i <= totalPages; i++) {
+        // Show 1, 50, and surround current page
+        if (i === 1 || i === totalPages || (i >= currentPage - 2 && i <= currentPage + 2)) {
+            const btn = document.createElement('button');
+            btn.className = `w-8 h-8 rounded-full transition-colors flex items-center justify-center ${i === currentPage ? 'bg-primary text-on-primary font-bold shadow-[0_0_15px_rgba(76,214,255,0.4)]' : 'text-slate-400 hover:text-cyan-300 hover:bg-white/5'}`;
+            btn.innerText = i;
+            btn.onclick = () => renderPage(i);
+            pageNumbers.appendChild(btn);
+        } else if (i === currentPage - 3 || i === currentPage + 3) {
+            const dots = document.createElement('span');
+            dots.className = 'w-8 h-8 flex items-center justify-center text-slate-600';
+            dots.innerText = '···';
+            pageNumbers.appendChild(dots);
+        }
+    }
+    
+    // Update Prev Button
+    const prevBtn = document.getElementById('prev-btn');
+    if(currentPage === 1) {
+        prevBtn.disabled = true;
+        prevBtn.classList.add('opacity-30', 'cursor-not-allowed');
+        prevBtn.classList.remove('hover:bg-surface-container-high', 'group');
+    } else {
+        prevBtn.disabled = false;
+        prevBtn.classList.remove('opacity-30', 'cursor-not-allowed');
+        prevBtn.classList.add('hover:bg-surface-container-high', 'group');
+    }
+    
+    // Update Next Button
+    const nextBtn = document.getElementById('next-btn');
+    if(currentPage === totalPages) {
+        nextBtn.disabled = true;
+        nextBtn.classList.add('opacity-30', 'cursor-not-allowed');
+        nextBtn.classList.remove('hover:bg-primary/20', 'group');
+    } else {
+        nextBtn.disabled = false;
+        nextBtn.classList.remove('opacity-30', 'cursor-not-allowed');
+        nextBtn.classList.add('hover:bg-primary/20', 'group');
+    }
+}
+
+document.getElementById('prev-btn').addEventListener('click', () => renderPage(currentPage - 1));
+document.getElementById('next-btn').addEventListener('click', () => renderPage(currentPage + 1));
+
+// Keyboard Navigation
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') renderPage(currentPage - 1);
+    else if (e.key === 'ArrowRight') renderPage(currentPage + 1);
+});
+
+// Initialize first page
+renderPage(1);
+</script>
+</body>
+</html>
